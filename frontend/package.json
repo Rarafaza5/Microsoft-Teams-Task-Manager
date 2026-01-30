@@ -1,0 +1,48 @@
+{
+  "name": "m365-task-manager-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Microsoft 365 Teams Task Manager",
+  "private": true,
+  "dependencies": {
+    "@fluentui/react": "^8.118.0",
+    "@fluentui/react-components": "^9.47.0",
+    "@fluentui/react-icons": "^2.0.228",
+    "@microsoft/teams-js": "^2.19.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.3",
+    "axios": "^1.6.2",
+    "date-fns": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

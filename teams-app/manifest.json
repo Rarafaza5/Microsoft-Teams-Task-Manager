@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "YOUR-TEAMS-APP-ID",
+  "packageName": "com.microsoft.teams.taskmanager",
+  "developer": {
+    "name": "Your Company Name",
+    "websiteUrl": "https://your-website.com",
+    "privacyUrl": "https://your-website.com/privacy",
+    "termsOfUseUrl": "https://your-website.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Task Manager",
+    "full": "Microsoft 365 Task Manager for Teams"
+  },
+  "description": {
+    "short": "Manage tasks seamlessly within Teams",
+    "full": "A comprehensive task management solution that integrates with Microsoft Teams and Microsoft To Do. Create, assign, and track tasks directly within your team channels with real-time notifications and analytics."
+  },
+  "accentColor": "#0078D4",
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://your-ngrok-url.ngrok.io/config",
+      "canUpdateConfiguration": true,
+      "scopes": ["team", "groupchat"]
+    }
+  ],
+  "staticTabs": [
+    {
+      "entityId": "taskmanager",
+      "name": "Tasks",
+      "contentUrl": "https://your-ngrok-url.ngrok.io",
+      "websiteUrl": "https://your-ngrok-url.ngrok.io",
+      "scopes": ["personal"]
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "your-ngrok-url.ngrok.io",
+    "login.microsoftonline.com",
+    "*.office.com"
+  ],
+  "webApplicationInfo": {
+    "id": "YOUR-AZURE-CLIENT-ID",
+    "resource": "api://your-ngrok-url.ngrok.io/YOUR-AZURE-CLIENT-ID"
+  }
+}
